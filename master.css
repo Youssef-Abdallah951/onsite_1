@@ -1,0 +1,196 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+header{
+    background-color: #333;
+}
+ul li{
+    list-style: none;
+    display: inline-block;
+    position: relative;
+    left: 70%;
+    bottom: 15px;
+    margin-right: 10px;
+    padding: 14px 12px;
+}
+a{
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+a:hover{
+    text-decoration: underline;
+}
+.r{
+    font-size: 1.5em;
+    position: relative;
+    left: 20px;
+    top: 20px;
+}
+.home{
+    background-image: url("./images/headerbg.png");
+    width: 100%;
+    height: 100vh;
+    background-repeat: no-repeat;
+}
+.home h2{
+    color: white;
+    font-size: 4em;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    position: relative;
+    top: 25%;
+}
+.home p{
+    text-align: center;
+    position: relative;
+    top: 40%;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.home button{
+    position: relative;
+    left: 45%;
+    top: 44%;
+    color: white;
+    background-color: transparent;
+    border: #6cb1ff 2px solid;
+    padding: 5px 16px;
+    font-family: sans-serif;
+    cursor: pointer;
+}
+.icons{
+    padding: 100px;
+    margin-left: 100px;
+}
+.row{
+    width: 80%;
+    margin: auto;
+}
+.icon{
+    float: left;
+    margin-right: 15px;
+    width: 30%;
+}
+.about{
+    width: 100%;
+    height: 100vh;
+    background-color: white;
+    line-height: 2;
+}
+.about .simple{
+    background-color: #eee;
+    padding: 20px 10px;
+}
+.about .simple h2{
+    text-align: center;
+}
+.about .simple p{
+    color: gray;
+}
+.gallary p{
+    color: gray;
+}
+.gallary p,.gallary h2{
+    text-align: center;
+}
+.gallary img{
+    margin-left: 80px;
+    margin-top: 10px;
+    position: relative;
+    top: 10px;
+}
+.road{
+    width: 100%;
+    height: 98vh;
+    background-image: url(images/contactbg.png);
+    background-repeat: no-repeat;
+}
+.road h3{
+    font-size: 35px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: white;
+    text-align: center;
+}
+form{
+    width: 200px;
+    text-align: center;
+    margin: 50px auto;
+}
+input{
+    display: block;
+}
+input,textarea{
+    background-color: transparent;
+    border: white 1px solid;
+    border-radius: 6px;
+    caret-color: yellowgreen;
+}
+input{
+    width: 300px;
+    padding: 10px;
+    color: white;
+}
+::placeholder{
+    color: white;
+}
+:focus{
+    border: white 3px solid;
+}
+input,textarea:focus{
+    outline: none;
+}
+textarea{
+    color: white;
+    text-indent: 15px;
+}
+.ck{
+    width: 10px;
+    position: absolute;
+    left: 43%;
+}
+.s{
+    position: relative;
+    left: -20%;
+    bottom: 10px;
+    color: white;
+}
+.sub{
+    color: white;
+    border: 3px aqua solid;
+    width: 100px;
+    position: relative;
+    left: 100%;
+    bottom: 35px;
+    cursor: pointer;
+    font-size: 1.2em;
+}
+.footer{
+background-color: #eee;
+text-align: right;
+}
+.footer a{
+text-decoration: none;
+font-size: 36px;
+margin: 5px;
+color: #61c2f7;
+}
+@media(max-width:768px){
+    body{
+        width: 100%;
+    }
+}
+
+@media(min-width:768px) and (max-width:1024px){
+    body{
+        width: 50%;
+    }
+}
+@media(max-width:1024px){
+    body{
+        width: 50%;
+    }
+}
